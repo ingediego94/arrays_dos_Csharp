@@ -1,0 +1,14 @@
+/home/diego/Documents/diego_dev/arrays_dos/bin/Debug/net8.0/arrays_dos
+/home/diego/Documents/diego_dev/arrays_dos/bin/Debug/net8.0/arrays_dos.deps.json
+/home/diego/Documents/diego_dev/arrays_dos/bin/Debug/net8.0/arrays_dos.runtimeconfig.json
+/home/diego/Documents/diego_dev/arrays_dos/bin/Debug/net8.0/arrays_dos.dll
+/home/diego/Documents/diego_dev/arrays_dos/bin/Debug/net8.0/arrays_dos.pdb
+/home/diego/Documents/diego_dev/arrays_dos/obj/Debug/net8.0/arrays_dos.GeneratedMSBuildEditorConfig.editorconfig
+/home/diego/Documents/diego_dev/arrays_dos/obj/Debug/net8.0/arrays_dos.AssemblyInfoInputs.cache
+/home/diego/Documents/diego_dev/arrays_dos/obj/Debug/net8.0/arrays_dos.AssemblyInfo.cs
+/home/diego/Documents/diego_dev/arrays_dos/obj/Debug/net8.0/arrays_dos.csproj.CoreCompileInputs.cache
+/home/diego/Documents/diego_dev/arrays_dos/obj/Debug/net8.0/arrays_dos.dll
+/home/diego/Documents/diego_dev/arrays_dos/obj/Debug/net8.0/refint/arrays_dos.dll
+/home/diego/Documents/diego_dev/arrays_dos/obj/Debug/net8.0/arrays_dos.pdb
+/home/diego/Documents/diego_dev/arrays_dos/obj/Debug/net8.0/arrays_dos.genruntimeconfig.cache
+/home/diego/Documents/diego_dev/arrays_dos/obj/Debug/net8.0/ref/arrays_dos.dll
